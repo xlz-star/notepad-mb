@@ -1,0 +1,44 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "xlz-star/editing"
+
+// Values
+pub fn find(String, String, sensitive? : Bool) -> Array[(Int32, Int32)]
+
+// Errors
+
+// Types and methods
+type Document
+pub fn Document::anchor(Self) -> Int32
+pub fn Document::boundary(Self, Bool, word? : Bool) -> Int32
+pub fn Document::break_group(Self) -> Unit
+pub fn Document::cancel_composition(Self) -> Unit
+pub fn Document::characters(Self) -> Int32
+pub fn Document::committed(Self) -> String
+pub fn Document::cursor(Self) -> Int32
+pub fn Document::delete(Self, Bool, word? : Bool) -> Unit
+pub fn Document::horizontal(Self, Bool, word? : Bool, selecting? : Bool) -> Unit
+pub fn Document::insert(Self, String, target? : (Int32, Int32), typing? : Bool) -> Unit
+pub fn Document::line_col(Self) -> (Int32, Int32)
+pub fn Document::line_count(Self) -> Int32
+pub fn Document::line_end(Self, Int32) -> Int32
+pub fn Document::line_of(Self, Int32) -> Int32
+pub fn Document::line_start(Self, Int32) -> Int32
+pub fn Document::marked(Self) -> (Int32, Int32)?
+pub fn Document::move_to(Self, Int32, selecting? : Bool) -> Unit
+pub fn Document::new(text? : String) -> Self
+pub fn Document::preedit(Self, (Int32, Int32)?, String, (Int32, Int32)?) -> Unit
+pub fn Document::redo(Self) -> Unit
+pub fn Document::replace_all(Self, String, String, sensitive? : Bool) -> Int32
+pub fn Document::revision(Self) -> Int32
+pub fn Document::select(Self, Int32, Int32) -> Unit
+pub fn Document::select_line(Self, Int32) -> Unit
+pub fn Document::select_word(Self, Int32) -> Unit
+pub fn Document::selected(Self) -> StringView
+pub fn Document::selection(Self) -> (Int32, Int32)
+pub fn Document::step(Self, Array[(Int32, Int32)], backward? : Bool, include_selection? : Bool) -> Unit
+pub fn Document::text(Self) -> String
+pub fn Document::undo(Self) -> Unit
+
+// Type aliases
+
+// Traits

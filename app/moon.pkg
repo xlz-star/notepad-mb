@@ -1,0 +1,23 @@
+import {
+  "xlz-star/editing",
+  "xlz-star/moonbow/kit/editor",
+  "local/notepad/native",
+  "moonbitlang/core/env",
+  "moonbitlang/core/encoding/utf8",
+  "moonbitlang/core/json",
+  "moonbitlang/core/string",
+  "moonbitlang/x/time",
+  "moonbitlang/x/path",
+  "moonbitlang/x/uuid",
+  "moonbitlang/x/fs",
+  "xlz-star/moonbow/scene",
+  "xlz-star/moonbow/ui",
+}
+
+import {
+  "xlz-star/moonbow/gpu",
+  "moonbitstack/moonimage/png",
+  "moonbitstack/moonimage/raster",
+} for "wbtest"
+
+supported_targets = "native"

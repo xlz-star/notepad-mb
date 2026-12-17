@@ -1,0 +1,4 @@
+import {
+  "moonbit-community/unicode-data/case_mapping" @casing,
+  "moonbit-community/unicode-segmentation" @seg,
+}

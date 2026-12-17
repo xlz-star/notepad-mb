@@ -1,0 +1,31 @@
+Notepad for Moonbow
+
+Based on Ashutosh Swamy's GPUI Notepad, revision 32d48947
+https://github.com/ashutoshswamy/gpui-notepad/tree/32d48947
+Copyright (c) 2026 Ashutosh Swamy. See LICENSE for the complete MIT terms.
+
+This edition rewrites the editor, search, tabs, storage and desktop integration
+in MoonBit and uses the system menu and file dialog APIs through native code.
+The project link refers to the original GPUI application. This edition does
+not install updates from the original application's releases.
+
+The MIT components xlz-star/editing and justjavac/dialog are covered by
+LICENSE, LICENSE-mdp and LICENSE-dialog.
+
+Apache-2.0 modules linked by the native desktop target (licenses/Apache-2.0)
+
+  xlz-star/moonbow 0.6.0
+  moonbitlang/x 0.5.9, moonbit-community/unicode-segmentation 0.8.1,
+  unicode-data 0.8.1 and clipboard 0.1.14
+  moonbitstack/moonimage 0.2.1, moonbase 0.5.1, mooncrypt 0.5.2,
+  moonrgba 0.2.1 and moonzip 0.4.1
+  Milky2018/css 0.6.0, svg 0.6.0, xml 0.6.0, moon_skrifa 0.2.0,
+  moon_swash 0.1.16, moon_yazi 0.1.4, moon_zeno 0.1.6,
+  wgpu_mbt 0.16.2 and windowing 0.1.2
+
+MoonBit Core, Copyright 2025 International Digital Economy Academy, is
+licensed under Apache-2.0. See licenses/core-NOTICE, licenses/css-NOTICE
+and licenses/svg-NOTICE. Unicode data terms are in licenses/Unicode-3.0.
+Moonbow includes Apache-2.0 adaptations of chicle, window, moon_cosmic and
+moon_swash. Its Wuffs image decoder and Flutter-derived renderer portions
+are covered by licenses/Wuffs (MIT) and licenses/Flutter (BSD-3-Clause).

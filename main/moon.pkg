@@ -1,0 +1,9 @@
+import {
+  "local/notepad/app",
+  "xlz-star/moonbow/platform" @host,
+  "xlz-star/moonbow/ui",
+}
+
+supported_targets = "native"
+
+pkgtype(kind: "executable")

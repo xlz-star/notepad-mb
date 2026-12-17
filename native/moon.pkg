@@ -1,0 +1,11 @@
+import {
+  "moonbitlang/core/encoding/utf8",
+  "moonbitlang/x/path",
+}
+
+supported_targets = "native"
+
+options(
+  "native-stub": [ "host.c", "menu.c" ],
+  link: { "native": { "stub-cc-flags": "${build.HOST_FLAGS}" } },
+)

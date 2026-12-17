@@ -1,0 +1,25 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/notepad/native"
+
+// Values
+pub fn character_palette() -> Unit
+
+pub fn fonts() -> Map[String, String]
+
+pub fn menu(String, String, String, () -> Unit, shift? : Bool, option? : Bool, control? : Bool, command? : Bool, separate? : Bool) -> Unit
+
+pub fn platform() -> Int32
+
+pub fn publish(String, String, Bool) -> Unit raise
+
+pub fn resolve(String) -> String raise
+
+pub fn sync_menu(String, Bool, Bool, Bool) -> Unit
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

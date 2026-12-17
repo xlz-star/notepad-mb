@@ -1,0 +1,20 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/notepad/app"
+
+import {
+  "xlz-star/moonbow/scene",
+  "xlz-star/moonbow/ui",
+}
+
+// Values
+pub let background : @scene.Rgba
+
+pub fn mount(@ui.Window, @ui.App) -> Unit
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits
