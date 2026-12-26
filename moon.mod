@@ -9,7 +9,7 @@ description = "Multi-tab MoonBit and Moonbow adaptation of ashutoshswamy/gpui-no
 preferred_target = "native"
 
 import {
-  "xlz-star/moonbow@0.6.0",
+  "xlz-star/moonbow@0.13.0",
   "xlz-star/editing@0.1.0",
   "moonbitlang/x@0.5.9",
   "moonbitstack/moonimage@0.2.1",

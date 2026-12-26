@@ -19,7 +19,7 @@ fn Notepad::field(
   .bg(c.input)
   .px(6)
   .child(
-    editor.element(c.style(self.prefs, field=true), on_change=() => {
+    editor.element(c.style(self.prefs, field=true), window=w, on_change=() => {
       if query {
         self.query_changed(w)
       }

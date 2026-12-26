@@ -184,7 +184,7 @@ impl @ui.Render for Notepad with fn render(self, w, _) {
     .flex_col()
     .overflow_hidden()
     .child(
-      tab.editor.element(c.style(self.prefs), hits=self.hits, on_change=() => {
+      tab.editor.element(c.style(self.prefs), hits=self.hits, window=w, on_change=() => {
         self.menu = None
         self.status = ""
         self.refresh_search()
